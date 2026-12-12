@@ -1,0 +1,523 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>域核科技 · 游戏测试服务｜首页</title>
+  <meta name="description" content="为游戏研发提供专业、灵活、可靠的质量保障：功能测试、发行测试、兼容测试，真人真机、全流程交付、按单结算。">
+  <meta name="theme-color" content="#F5F4F0">
+  <link rel="icon" href="assets/img/favicon-yuhe.png" type="image/png">
+  <link rel="preload" as="image" href="assets/img/players.jpg">
+  <script>document.documentElement.classList.add("js");</script>
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="域核科技 · 游戏测试服务">
+  <meta property="og:description" content="功能测试、发行测试、兼容测试；真人真机、全流程交付、按单结算。">
+  <meta property="og:image" content="assets/img/og-cover.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="assets/css/style.css?v=20261213e">
+  <link rel="stylesheet" href="assets/css/portal.css?v=20261213e">
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+  <defs>
+    <filter id="stamp-rough" x="-20%" y="-20%" width="140%" height="140%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" seed="7" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="3.2" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+  </defs>
+  <symbol id="stamp" viewBox="0 0 200 200">
+    <g filter="url(#stamp-rough)" fill="none" stroke="currentColor">
+      <circle cx="100" cy="100" r="86" stroke-width="6"/>
+      <circle cx="100" cy="100" r="71" stroke-width="2" stroke-dasharray="1 7" stroke-linecap="round"/>
+    </g>
+    <g filter="url(#stamp-rough)" fill="currentColor" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-weight="900">
+      <text x="100" y="68" font-size="12" letter-spacing="3.5" opacity=".85">GAME QA</text>
+      <text x="100" y="112" font-size="37" letter-spacing="1">SOLVED</text>
+      <text x="100" y="136" font-size="10.5" letter-spacing="3.2" opacity=".85">QA PASSED</text>
+    </g>
+  </symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h13M12 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.6 3.5h3l1.4 4-2 1.4a12 12 0 005.7 5.7l1.4-2 4 1.4v3a2 2 0 01-2.2 2A16.5 16.5 0 014.6 5.7a2 2 0 012-2.2z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
+  <symbol id="i-wechat" viewBox="0 0 24 24">
+    <path d="M9.6 4C6 4 3.2 6.4 3.2 9.4c0 1.7.9 3.2 2.4 4.2l-.7 2.2 2.4-1.2c.6.2 1.3.3 2 .3 3.6 0 6.4-2.4 6.4-5.5S13.2 4 9.6 4Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+    <path d="M16.4 9.6c2.8 0 5 1.9 5 4.3 0 1.3-.7 2.5-1.9 3.4l.6 1.8-1.9-.9c-.5.1-1 .2-1.6.2-2.8 0-5-1.9-5-4.3s2.2-4.5 4.8-4.5Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+  </symbol>
+</svg>
+
+<header class="site-header" id="siteHeader">
+  <div class="shell header-inner">
+    <a class="brand" href="index.html" aria-label="域核科技 · 游戏测试服务">
+      <img class="brand-logo" src="assets/img/logo-yuhe.png" alt="域核科技" width="844" height="160">
+      <span class="brand-text">
+        <strong>珠海市域核科技有限公司</strong>
+        <em>游戏测试服务 · GAME QA SERVICE</em>
+      </span>
+    </a>
+
+    <nav class="nav" id="primaryNav" aria-label="主导航">
+      <a href="index.html" class="is-active" aria-current="page">首页</a>
+      <a href="pricing.html">报价方案</a>
+      <a href="contact.html">联系我们</a>
+      <div class="nav-foot">
+        <a class="nav-tel" href="tel:+8618601291984">186 0129 1984</a>
+        <p>联系人：王老师 · 紧急问题 30 分钟内响应</p>
+        <a class="btn btn-outline" href="contact.html">预约测试方案<svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </div>
+    </nav>
+
+    <div class="header-actions">
+      <a class="btn btn-sm" href="contact.html">预约测试方案<svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      <button class="menu-btn" id="menuBtn" type="button" aria-label="打开菜单" aria-expanded="false" aria-controls="primaryNav">
+        <span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+<div class="nav-scrim" id="navScrim"></div>
+
+<main id="main">
+
+  <!-- 首屏 -->
+  <section class="hero" id="top">
+    <div class="shell hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow reveal"><span class="tick" aria-hidden="true"></span>GAME TESTING SERVICE<span class="eyebrow-extra"><i>/</i>15 YEARS OF QA</span></p>
+        <h1 class="hero-title reveal" style="--d:60ms">
+          <span class="line">游戏测试</span>
+          <span class="line">服务<svg class="stamp stamp-hero" aria-hidden="true"><use href="#stamp"/></svg></span>
+        </h1>
+        <p class="hero-lede reveal" style="--d:140ms">
+          质量不是上线前的最后一道关卡，而是从需求评审就开始的判断。<br>
+          所以只用真机、真人、真数据——<b>把玩家会踩的坑，提前踩一遍。</b>
+        </p>
+        <div class="hero-actions reveal" style="--d:200ms">
+          <a class="btn" href="contact.html">预约测试方案<svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="btn btn-outline" href="pricing.html">查看报价方案<svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </div>
+        <ul class="hero-stats reveal" style="--d:260ms">
+          <li><strong>15<em>+</em></strong><span>年测试深耕</span></li>
+          <li><strong>3<em>类</em></strong><span>功能 · 发行 · 兼容</span></li>
+          <li><strong>30<em>min</em></strong><span>紧急问题响应</span></li>
+        </ul>
+      </div>
+      <div class="hero-media reveal" style="--d:120ms">
+        <figure class="hero-frame">
+          <div class="hero-img"><img src="assets/img/players.jpg" alt="真机测试现场" width="1600" height="1067" fetchpriority="high"></div>
+          <figcaption>
+            <span>全流程质量保障</span>
+            <span>需求评审 → 上线回归</span>
+          </figcaption>
+        </figure>
+        <div class="hero-tag">
+          <span class="hero-tag-k">一企一案</span>
+          <span class="hero-tag-v">专属测试方案，全程保驾护航</span>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- 案例 -->
+  <section class="section" id="cases">
+    <div class="shell">
+      <div class="sec-head reveal">
+        <span class="sec-no">01</span>
+        <div class="sec-title">
+          <h2>游戏测试案例</h2>
+          <p class="sec-en">CASES / REAL TESTING</p>
+        </div>
+        <span class="sec-line"></span>
+        <p class="sec-side">覆盖多类型游戏产品<br>真人真机深度实测</p>
+      </div>
+
+      <div class="cases-carousel" id="casesCarousel">
+        <button class="cases-arrow is-prev" type="button" id="casesPrev" aria-label="上一页">‹</button>
+        <button class="cases-arrow is-next" type="button" id="casesNext" aria-label="下一页">›</button>
+        <div class="cases-clip">
+          <div class="cases-track">
+        <div class="cases-page">
+          <a class="case-tile reveal" href="contact.html">
+            <div class="media"><img src="assets/img/case-01.jpg" alt="" loading="lazy"><b>诛仙世界</b></div>
+            <div class="body">
+              <div class="meta"><span>PC</span><i></i><span>功能测试</span><i></i><span>兼容测试</span></div>
+            </div>
+          </a>
+          <a class="case-tile reveal" style="--d:60ms" href="contact.html">
+            <div class="media"><img src="assets/img/case-02.jpg" alt="" loading="lazy"><b>神鬼传奇</b></div>
+            <div class="body">
+              <div class="meta"><span>PC</span><i></i><span>功能测试</span><i></i><span>兼容测试</span></div>
+            </div>
+          </a>
+          <a class="case-tile reveal" style="--d:120ms" href="contact.html">
+            <div class="media"><img src="assets/img/case-03.jpg" alt="" loading="lazy"><b>口袋西游</b></div>
+            <div class="body">
+              <div class="meta"><span>PC</span><i></i><span>功能测试</span><i></i><span>兼容测试</span></div>
+            </div>
+          </a>
+          <a class="case-tile reveal" href="contact.html">
+            <div class="media"><img src="assets/img/case-04.jpg" alt="" loading="lazy"><b>捉迷藏</b></div>
+            <div class="body">
+              <div class="meta"><span>PC</span><i></i><span>功能测试</span><i></i><span>兼容测试</span></div>
+            </div>
+          </a>
+          <a class="case-tile reveal" style="--d:60ms" href="contact.html">
+            <div class="media"><img src="assets/img/cubes.jpg" alt="" loading="lazy"><b>烈焰传奇-英雄合击</b></div>
+            <div class="body">
+              <div class="meta"><span>PC</span><i></i><span>功能测试</span><i></i><span>兼容测试</span></div>
+            </div>
+          </a>
+          <a class="case-tile reveal" style="--d:120ms" href="contact.html">
+            <div class="media"><img src="assets/img/case-06.jpg" alt="" loading="lazy"><b>异环</b></div>
+            <div class="body">
+              <div class="meta"><span>移动端</span><i></i><span>功能测试</span><i></i><span>兼容测试</span></div>
+            </div>
+          </a>
+        </div>
+        <div class="cases-page">
+          <a class="case-tile reveal" href="contact.html">
+            <div class="media"><img src="assets/img/case-07.jpg" alt="" loading="lazy"><b>新诛仙手游</b></div>
+            <div class="body">
+              <div class="meta"><span>移动端</span><i></i><span>功能测试</span><i></i><span>兼容测试</span></div>
+            </div>
+          </a>
+          <a class="case-tile reveal" style="--d:60ms" href="contact.html">
+            <div class="media"><img src="assets/img/case-08.jpg" alt="" loading="lazy"><b>神雕侠侣手游</b></div>
+            <div class="body">
+              <div class="meta"><span>移动端</span><i></i><span>功能测试</span><i></i><span>兼容测试</span></div>
+            </div>
+          </a>
+          <a class="case-tile reveal" style="--d:120ms" href="contact.html">
+            <div class="media"><img src="assets/img/case-09.jpg" alt="" loading="lazy"><b>淡墨水云乡</b></div>
+            <div class="body">
+              <div class="meta"><span>移动端</span><i></i><span>功能测试</span><i></i><span>兼容测试</span></div>
+            </div>
+          </a>
+          <a class="case-tile reveal" href="contact.html">
+            <div class="media"><img src="assets/img/case-10.jpg" alt="" loading="lazy"><b>我的起源</b></div>
+            <div class="body">
+              <div class="meta"><span>移动端</span><i></i><span>功能测试</span><i></i><span>兼容测试</span></div>
+            </div>
+          </a>
+          <a class="case-tile reveal" style="--d:60ms" href="contact.html">
+            <div class="media"><img src="assets/img/case-11.jpg" alt="" loading="lazy"><b>非常英雄救世奇缘</b></div>
+            <div class="body">
+              <div class="meta"><span>移动端</span><i></i><span>功能测试</span><i></i><span>兼容测试</span></div>
+            </div>
+          </a>
+          <a class="case-tile reveal" style="--d:120ms" href="contact.html">
+            <div class="media"><img src="assets/img/case-12.jpg" alt="" loading="lazy"><b>神雕侠侣2手游</b></div>
+            <div class="body">
+              <div class="meta"><span>移动端</span><i></i><span>功能测试</span><i></i><span>兼容测试</span></div>
+            </div>
+          </a>
+        </div>
+        <div class="cases-page">
+          <a class="case-tile reveal" href="contact.html">
+            <div class="media"><img src="assets/img/case-13.jpg" alt="" loading="lazy"><b>战神遗迹</b></div>
+            <div class="body">
+              <div class="meta"><span>移动端</span><i></i><span>功能测试</span><i></i><span>兼容测试</span></div>
+            </div>
+          </a>
+          <a class="case-tile reveal" style="--d:60ms" href="contact.html">
+            <div class="media"><img src="assets/img/case-14.jpg" alt="" loading="lazy"><b>米塔</b></div>
+            <div class="body">
+              <div class="meta"><span>移动端</span><i></i><span>功能测试</span><i></i><span>兼容测试</span></div>
+            </div>
+          </a>
+          <a class="case-tile reveal" style="--d:120ms" href="contact.html">
+            <div class="media"><img src="assets/img/retro.jpg" alt="" loading="lazy"><b>暗黑黎明</b></div>
+            <div class="body">
+              <div class="meta"><span>移动端</span><i></i><span>功能测试</span><i></i><span>兼容测试</span></div>
+            </div>
+          </a>
+          <a class="case-tile reveal" href="contact.html">
+            <div class="media"><img src="assets/img/players.jpg" alt="" loading="lazy"><b>凡人修仙传</b></div>
+            <div class="body">
+              <div class="meta"><span>塞班</span><i></i><span>功能测试</span><i></i><span>兼容测试</span></div>
+            </div>
+          </a>
+          <a class="case-tile reveal" style="--d:60ms" href="contact.html">
+            <div class="media"><img src="assets/img/cubes.jpg" alt="" loading="lazy"><b>魂弹来了</b></div>
+            <div class="body">
+              <div class="meta"><span>移动端</span><i></i><span>功能测试</span><i></i><span>兼容测试</span></div>
+            </div>
+          </a>
+          <a class="case-tile reveal" style="--d:120ms" href="contact.html">
+            <div class="media"><img src="assets/img/puzzle.jpg" alt="" loading="lazy"><b>WordSlice</b></div>
+            <div class="body">
+              <div class="meta"><span>移动端</span><i></i><span>功能测试</span><i></i><span>兼容测试</span></div>
+            </div>
+          </a>
+        </div>
+        <div class="cases-page">
+          <a class="case-tile reveal" href="contact.html">
+            <div class="media"><img src="assets/img/handle.jpg" alt="" loading="lazy"><b>Merge Stone</b></div>
+            <div class="body">
+              <div class="meta"><span>移动端</span><i></i><span>功能测试</span><i></i><span>兼容测试</span></div>
+            </div>
+          </a>
+          <a class="case-tile reveal" style="--d:60ms" href="contact.html">
+            <div class="media"><img src="assets/img/phones.jpg" alt="" loading="lazy"><b>Meeerge 3 in 1</b></div>
+            <div class="body">
+              <div class="meta"><span>移动端</span><i></i><span>功能测试</span><i></i><span>兼容测试</span></div>
+            </div>
+          </a>
+          <a class="case-tile reveal" style="--d:120ms" href="contact.html">
+            <div class="media"><img src="assets/img/case-21.jpg" alt="" loading="lazy"><b>Dragon Fram Adventure</b></div>
+            <div class="body">
+              <div class="meta"><span>移动端</span><i></i><span>功能测试</span><i></i><span>兼容测试</span></div>
+            </div>
+          </a>
+          <a class="case-tile reveal" href="contact.html">
+            <div class="media"><img src="assets/img/players.jpg" alt="" loading="lazy"><b>Silly animal：Vacuum world</b></div>
+            <div class="body">
+              <div class="meta"><span>移动端</span><i></i><span>功能测试</span><i></i><span>兼容测试</span></div>
+            </div>
+          </a>
+          <a class="case-tile reveal" style="--d:60ms" href="contact.html">
+            <div class="media"><img src="assets/img/cubes.jpg" alt="" loading="lazy"><b>Fairyscapes Adventure</b></div>
+            <div class="body">
+              <div class="meta"><span>移动端</span><i></i><span>功能测试</span><i></i><span>兼容测试</span></div>
+            </div>
+          </a>
+          <a class="case-tile reveal" style="--d:120ms" href="contact.html">
+            <div class="media"><img src="assets/img/puzzle.jpg" alt="" loading="lazy"><b>Mergical</b></div>
+            <div class="body">
+              <div class="meta"><span>移动端</span><i></i><span>功能测试</span><i></i><span>兼容测试</span></div>
+            </div>
+          </a>
+        </div>
+        <div class="cases-page">
+          <a class="case-tile reveal" href="contact.html">
+            <div class="media"><img src="assets/img/handle.jpg" alt="" loading="lazy"><b>文明觉醒</b></div>
+            <div class="body">
+              <div class="meta"><span>移动端</span><i></i><span>功能测试</span><i></i><span>兼容测试</span></div>
+            </div>
+          </a>
+          <a class="case-tile reveal" style="--d:60ms" href="contact.html">
+            <div class="media"><img src="assets/img/phones.jpg" alt="" loading="lazy"><b>阿卡迪亚</b></div>
+            <div class="body">
+              <div class="meta"><span>移动端</span><i></i><span>功能测试</span><i></i><span>兼容测试</span></div>
+            </div>
+          </a>
+          <a class="case-tile reveal" style="--d:120ms" href="contact.html">
+            <div class="media"><img src="assets/img/case-27.jpg" alt="" loading="lazy"><b>燃烧海域</b></div>
+            <div class="body">
+              <div class="meta"><span>移动端</span><i></i><span>功能测试</span><i></i><span>兼容测试</span></div>
+            </div>
+          </a>
+          <a class="case-tile reveal" href="contact.html">
+            <div class="media"><img src="assets/img/players.jpg" alt="" loading="lazy"><b>Gangster Gene</b></div>
+            <div class="body">
+              <div class="meta"><span>移动端</span><i></i><span>功能测试</span><i></i><span>兼容测试</span></div>
+            </div>
+          </a>
+        </div>
+        
+          </div>
+        </div>
+        <div class="cases-dots" id="casesDots" role="tablist" aria-label="案例分页"></div>
+        <p class="cases-count">第 <b id="casesNow">1</b> / 5 页</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 为什么选择 -->
+  <section class="section section-tint" id="why">
+    <div class="shell">
+      <div class="sec-head reveal">
+        <span class="sec-no">02</span>
+        <div class="sec-title">
+          <h2>为什么选择我们</h2>
+          <p class="sec-en">WHY YUHE TECH</p>
+        </div>
+        <span class="sec-line"></span>
+        <p class="sec-side">从排期到收尾<br>四步都写进方案</p>
+      </div>
+
+      <div class="g4">
+        <div class="pillar reveal">
+          <span class="no">01</span>
+          <h3>范围先落地</h3>
+          <p>包体、机型、验收标准与工期先写进方案，报价按范围出，不靠低价进场再补项。</p>
+        </div>
+        <div class="pillar reveal" style="--d:60ms">
+          <span class="no">02</span>
+          <h3>问题不过夜</h3>
+          <p>测试日当天同步进度与新增缺陷，阻塞问题即时升级，不攒到结项才给一份汇总。</p>
+        </div>
+        <div class="pillar reveal" style="--d:120ms">
+          <span class="no">03</span>
+          <h3>一人跟到底</h3>
+          <p>从用例评审到结项复盘由同一负责人对接，需求变更有人接，口径不换人。</p>
+        </div>
+        <div class="pillar reveal" style="--d:180ms">
+          <span class="no">04</span>
+          <h3>上线不算完</h3>
+          <p>版本回归、热修验证与上线首周观察都算在服务里，报告交付不是终点。</p>
+        </div>
+      </div>
+
+      <ul class="stat-band reveal" style="margin-top:56px">
+        <li>
+          <strong><span data-count="8" data-suffix=" 名">8 名</span></strong>
+          <span>在编 QA 人数</span>
+        </li>
+        <li>
+          <strong><span data-count="3" data-suffix=" 级">3 级</span></strong>
+          <span>QA 等级梯队</span>
+        </li>
+        <li>
+          <strong><span data-count="1200" data-suffix=" 元">1,200 元</span></strong>
+          <span>统一人天报价</span>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 团队 -->
+  <section class="section" id="team">
+    <div class="shell">
+      <div class="sec-head reveal">
+        <span class="sec-no">03</span>
+        <div class="sec-title">
+          <h2>团队介绍</h2>
+          <p class="sec-en">TEAM / QA LEVELS</p>
+        </div>
+        <span class="sec-line"></span>
+        <p class="sec-side">不同等级 · 不同专长<br>按项目匹配 QA</p>
+      </div>
+
+      <div class="g4">
+        <article class="qa-card reveal">
+          <div class="head">
+            <div class="qa-avatar">王</div>
+            <div><h3>王老师<em class="qa-lv">专家 QA</em></h3><span class="lv">17 年</span></div>
+          </div>
+          <dl>
+            <div><dt>擅长</dt><dd>全品类、QA把控、海外</dd></div>
+            <div><dt>项目</dt><dd>头部项目质量把关</dd></div>
+          </dl>
+        </article>
+        <article class="qa-card reveal" style="--d:60ms">
+          <div class="head">
+            <div class="qa-avatar">张</div>
+            <div><h3>张老师<em class="qa-lv">专家 QA</em></h3><span class="lv">13 年</span></div>
+          </div>
+          <dl>
+            <div><dt>擅长</dt><dd>全品类、QA把控、海外</dd></div>
+            <div><dt>项目</dt><dd>千万级用户项目全流程</dd></div>
+          </dl>
+        </article>
+        <article class="qa-card reveal" style="--d:120ms">
+          <div class="head">
+            <div class="qa-avatar">然</div>
+            <div><h3>超然<em class="qa-lv">高级 QA</em></h3><span class="lv">6 年</span></div>
+          </div>
+          <dl>
+            <div><dt>擅长</dt><dd>FPS、SLG、RPG</dd></div>
+            <div><dt>项目</dt><dd>10 款以上项目测试</dd></div>
+          </dl>
+        </article>
+        <article class="qa-card reveal" style="--d:180ms">
+          <div class="head">
+            <div class="qa-avatar">宝</div>
+            <div><h3>宝哥<em class="qa-lv">高级 QA</em></h3><span class="lv">8 年</span></div>
+          </div>
+          <dl>
+            <div><dt>擅长</dt><dd>RPG、SLG、海外、自动化测试</dd></div>
+            <div><dt>项目</dt><dd>海外发行与合规复核</dd></div>
+          </dl>
+        </article>
+        <article class="qa-card reveal">
+          <div class="head">
+            <div class="qa-avatar">文</div>
+            <div><h3>哲文<em class="qa-lv">高级 QA</em></h3><span class="lv">4 年</span></div>
+          </div>
+          <dl>
+            <div><dt>擅长</dt><dd>FPS、RPG、SLG</dd></div>
+            <div><dt>项目</dt><dd>《异环》主测试</dd></div>
+          </dl>
+        </article>
+        <article class="qa-card reveal" style="--d:60ms">
+          <div class="head">
+            <div class="qa-avatar">雅</div>
+            <div><h3>雅韵姐<em class="qa-lv">中级 QA</em></h3><span class="lv">4 年</span></div>
+          </div>
+          <dl>
+            <div><dt>擅长</dt><dd>策略、模拟、RPG</dd></div>
+            <div><dt>项目</dt><dd>多端版本发行验收</dd></div>
+          </dl>
+        </article>
+        <article class="qa-card reveal" style="--d:120ms">
+          <div class="head">
+            <div class="qa-avatar">亮</div>
+            <div><h3>亮亮<em class="qa-lv">高级 QA</em></h3><span class="lv">11 年</span></div>
+          </div>
+          <dl>
+            <div><dt>擅长</dt><dd>FPS、RPG、SLG</dd></div>
+            <div><dt>项目</dt><dd>10 款以上项目测试</dd></div>
+          </dl>
+        </article>
+        <article class="qa-card reveal" style="--d:180ms">
+          <div class="head">
+            <div class="qa-avatar">丰</div>
+            <div><h3>恩丰<em class="qa-lv">高级 QA</em></h3><span class="lv">5 年</span></div>
+          </div>
+          <dl>
+            <div><dt>擅长</dt><dd>模拟、RPG、自动化测试</dd></div>
+            <div><dt>项目</dt><dd>多端版本发行验收</dd></div>
+          </dl>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 收尾 -->
+  </main>
+
+<div class="end-screen">
+
+<footer class="site-footer">
+  <div class="shell footer-grid">
+    <div class="footer-brand">
+      <img class="footer-logo" src="assets/img/logo-yuhe-light.png" alt="域核科技" width="844" height="160">
+      <strong class="footer-company">珠海市域核科技有限公司</strong>
+      <p>为研发提供专业、灵活、可靠的质量保障。</p>
+    </div>
+    <nav class="footer-nav" aria-label="页脚导航">
+      <h3>页面</h3>
+      <a href="index.html">首页</a>
+      <a href="pricing.html">报价方案</a>
+      <a href="contact.html">联系我们</a>
+    </nav>
+    <nav class="footer-nav" aria-label="页脚导航二">
+      <h3>服务</h3>
+      <a href="index.html#cases">测试案例</a>
+      <a href="pricing.html#tiers">功能 / 发行测试</a>
+      <a href="pricing.html#compat">兼容测试</a>
+    </nav>
+      <div class="footer-qr">
+        <h3>公众号</h3>
+        <div class="wx-head">
+          <img src="assets/img/wx-avatar.png" alt="域核科技 公众号头像" width="30" height="30" loading="lazy">
+          <span>域核科技</span>
+        </div>
+        <div class="qr-box is-filled"><img src="assets/img/wx-qr.jpg" alt="域核科技 公众号二维码" width="128" height="128" loading="lazy"></div>
+        <p>微信搜索「域核科技」</p>
+      </div>
+  </div>
+  <div class="shell footer-bottom">
+    <span>© <span id="year">2026</span> 珠海市域核科技有限公司 · 游戏测试服务</span>
+    <span>备案信息待补充</span>
+  </div>
+</footer>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="assets/js/main.js?v=20261213e"></script>
+<script src="assets/js/portal.js?v=20261213e"></script>
+</body>
+</html>
