@@ -27,7 +27,7 @@
 
   /* 案例排布：第一页固定 6 个，其余打乱随机分布到后面几页 */
   (function () {
-    var FIXED = ["诛仙世界", "诛仙小程序", "捉迷藏", "米塔", "异环", "Animal Rumble"];
+    var FIXED = ["异环", "诛仙世界", "捉迷藏", "Animal Rumble", "诛仙小程序", "米塔"];
     var track = document.querySelector("#casesCarousel .cases-track");
     if (!track) return;
     var tiles = [].slice.call(track.querySelectorAll(".case-tile"));
