@@ -1112,3 +1112,12 @@ a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visibl
 @media (max-width: 1020px) {
   .hero { min-height: auto; display: block; }
 }
+
+/* ---------- 九条理由（3×3 卡片） ---------- */
+.why-grid { grid-template-columns: repeat(3, 1fr); }
+@media (max-width: 1080px) {
+  .why-grid { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 860px) {
+  .why-grid { grid-template-columns: 1fr; }
+}
