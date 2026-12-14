@@ -25,6 +25,36 @@
     counters.forEach(function (el) { io.observe(el); });
   }
 
+  /* 案例排布：第一页固定 6 个，其余打乱随机分布到后面几页 */
+  (function () {
+    var FIXED = ["诛仙世界", "诛仙小程序", "捉迷藏", "米塔", "异环", "Animal Rumble"];
+    var track = document.querySelector("#casesCarousel .cases-track");
+    if (!track) return;
+    var tiles = [].slice.call(track.querySelectorAll(".case-tile"));
+    var pageEls = [].slice.call(track.querySelectorAll(".cases-page"));
+    if (tiles.length <= FIXED.length || !pageEls.length) return;
+
+    var fixed = [];
+    FIXED.forEach(function (name) {
+      for (var i = 0; i < tiles.length; i++) {
+        var b = tiles[i].querySelector(".media b");
+        var txt = b ? b.textContent.replace(/\s+/g, " ").trim() : "";
+        if (txt === name && fixed.indexOf(tiles[i]) < 0) { fixed.push(tiles[i]); break; }
+      }
+    });
+    if (!fixed.length) return;
+
+    var rest = tiles.filter(function (t) { return fixed.indexOf(t) < 0; });
+    for (var j = rest.length - 1; j > 0; j--) {
+      var k = Math.floor(Math.random() * (j + 1));
+      var tmp = rest[j]; rest[j] = rest[k]; rest[k] = tmp;
+    }
+    var order = fixed.concat(rest);
+    pageEls.forEach(function (page, i) {
+      order.slice(i * 6, i * 6 + 6).forEach(function (tile) { page.appendChild(tile); });
+    });
+  })();
+
   /* 案例分页 */
   var carousel = document.getElementById("casesCarousel");
   if (carousel) {
