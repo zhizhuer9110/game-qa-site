@@ -25,9 +25,13 @@
     counters.forEach(function (el) { io.observe(el); });
   }
 
-  /* 案例排布：第一页固定 6 个，其余打乱随机分布到后面几页 */
+  /* 案例排布：前两页固定顺序，其余打乱随机分布到后面几页 */
   (function () {
-    var FIXED = ["异环", "诛仙世界", "捉迷藏", "Animal Rumble", "诛仙小程序", "米塔"];
+    var FIXED = [
+      "异环", "诛仙世界", "捉迷藏", "Animal Rumble", "诛仙小程序", "米塔",
+      "幻塔", "梦幻新诛仙", "女神异闻录：夜幕魅影", "Dragon Fram Adventure", "WordSlice",
+      "Fairyscapes Adventure"
+    ];
     var track = document.querySelector("#casesCarousel .cases-track");
     if (!track) return;
     var tiles = [].slice.call(track.querySelectorAll(".case-tile"));
