@@ -54,6 +54,20 @@
       var tmp = rest[j]; rest[j] = rest[k]; rest[k] = tmp;
     }
     var order = fixed.concat(rest);
+
+    /* 末页只剩 1 张时，隐藏标记 data-optional 的卡片，避免出现单张尾页；
+       后续新增案例让末页 >= 2 张时，它会自动重新出现。 */
+    if (order.length % 6 === 1) {
+      for (var m = order.length - 1; m >= 0; m--) {
+        if (order[m].hasAttribute("data-optional")) {
+          var drop = order[m];
+          order.splice(m, 1);
+          drop.parentNode.removeChild(drop);
+          break;
+        }
+      }
+    }
+
     pageEls.forEach(function (page, i) {
       order.slice(i * 6, i * 6 + 6).forEach(function (tile) { page.appendChild(tile); });
     });
@@ -64,11 +78,19 @@
   if (carousel) {
     var track = carousel.querySelector(".cases-track");
     var pages = [].slice.call(carousel.querySelectorAll(".cases-page"));
+    pages = pages.filter(function (page) {
+      if (page.querySelector(".case-tile")) return true;
+      page.parentNode.removeChild(page);
+      return false;
+    });
     var prev = document.getElementById("casesPrev");
     var next = document.getElementById("casesNext");
     var dots = document.getElementById("casesDots");
     var now = document.getElementById("casesNow");
     var idx = 0;
+
+    var totalEl = document.getElementById("casesTotal");
+    if (totalEl) totalEl.textContent = String(pages.length);
 
     pages.forEach(function (_, i) {
       var b = document.createElement("button");
